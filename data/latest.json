@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "status": "verified",
-  "draw_no": 1254,
-  "draw_date": "2026-12-12",
+  "draw_no": 1255,
+  "draw_date": "2026-12-19",
   "numbers": [
-    24,
-    33,
-    36,
-    39,
-    41,
-    43
+    4,
+    14,
+    16,
+    23,
+    31,
+    45
   ],
-  "bonus": 23,
+  "bonus": 27,
   "ranks": {
     "1": {
-      "winners": 20,
-      "prize_per_game": 1465062394
+      "winners": 14,
+      "prize_per_game": 2038660849
     },
     "2": {
-      "winners": 74,
-      "prize_per_game": 65993802
+      "winners": 73,
+      "prize_per_game": 65162676
     },
     "3": {
-      "winners": 3058,
-      "prize_per_game": 1596973
+      "winners": 3266,
+      "prize_per_game": 1456484
     }
   },
   "source_url": "https://www.dhlottery.co.kr/lt645/result",
   "source_query": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-  "verified_at_kst": "2026-12-13T03:33:50+09:00"
+  "verified_at_kst": "2026-12-20T01:59:00+09:00"
 }
